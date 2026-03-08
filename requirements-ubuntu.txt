@@ -153,7 +153,7 @@ preshed==3.0.8
 progressbar33==2.4
 prompt-toolkit==3.0.39
 -e git+https://github.com/facebook/prophet.git@52a8723e32acc3b7ca08dee47f1ab2fcc9e3a7b0#egg=prophet&subdirectory=python
-protobuf==4.23.4
+protobuf==5.29.6
 ptyprocess==0.7.0
 pure-eval==0.2.2
 pyarrow==12.0.1
