@@ -255,7 +255,7 @@ urllib3==2.0.4
 user-agent==0.1.10
 vaderSentiment==3.3.2
 validators==0.20.0
-virtualenv==20.24.2
+virtualenv==20.36.1
 w3lib==2.1.2
 wasabi==1.1.2
 watchdog==3.0.0
