@@ -219,7 +219,7 @@ srsly==2.4.7
 stack-data==0.6.2
 statsmodels==0.14.0
 stocker==0.1.11
-streamlit==1.25.0
+streamlit==1.54.0
 sympy==1.12
 ta==0.10.2
 TA-Lib==0.4.27
